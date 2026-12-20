@@ -2,7 +2,7 @@ grade.js prints a grade, a pass status and a short message for a score from 0 to
 
 Boundary tests
 | Score | Expected grade | Expected program output |
-| --- | :--- | :--- |
+| :---: | :---: | :---: |
 | 0    | `Fail` | `Grade: Fail Status: not passed` `You have Failed!` |
 | 50   |  `C`   | `Grade: C Status: not passed` `A lot to improve!` |
 | 51   |  `B`   | `Grade: B Status: passed` `Some things need improvement!` |
